@@ -36,6 +36,8 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+/.tools/
+*.tsbuildinfo
 
 # Local design-intelligence vault junction
 knowledge-vault/

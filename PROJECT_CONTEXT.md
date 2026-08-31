@@ -23,20 +23,24 @@ Cinematic, tactile, assured, artful, and quietly unconventional.
 ## Available content
 
 - Three original, generated architectural interior photographs.
+- Three generated alternate project views for Olive Residence, Stone House, and Courtyard House.
+- Three generated portrait material studies covering olive upholstery, travertine/walnut, and plaster/bronze/light.
+- Three original editorial portraits for clearly fictional customer testimonials.
 - PRYZMID wordmark text and a project-local CSS logo mark.
 - Short studio positioning copy.
 
 ## Page requirements
 
-One desktop-first hero section with full-bleed media, navigation, oversized wordmark, two supporting text blocks, a contact action, and an accessible image-cycle control.
+One desktop-first full-bleed hero followed by a scroll-led Selected Projects chapter, an infinite client-logo carousel, and an asymmetric Customer Reviews chapter. The hero retains its navigation, oversized wordmark, supporting copy, contact action, and accessible image-cycle control. The project chapter introduces three fictional project identities through alternate room views, material studies, intentions, and concise specifications. The client chapter uses real-world brand symbols inside a clearly labeled concept roster; no actual relationship, endorsement, or affiliation is claimed. The reviews chapter presents three clearly fictional customer voices and original portraits in ordinary document flow, deliberately avoiding another sticky split-stage or carousel layout.
 
 ## Technical constraints
 
 - Next.js-compatible React, TypeScript, and CSS.
-- Hero-only scope; desktop art direction targets 1440px width.
+- Desktop art direction targets 1440px width; sticky project choreography must return to ordinary document flow on compact screens and under reduced motion.
 - Responsive fallback for compact screens.
 - No gradients, rounded cards, emoji, Inter, or Roboto.
 - Keyboard-operable controls and reduced-motion behavior.
+- Third-party marks must retain their original vector geometry, remain readable beside text labels, and be accompanied by a concept-use disclaimer.
 
 ## Reference direction
 
